@@ -67,6 +67,13 @@ projet_1/
 ## Roadmap
 Voir [docs/roadmap.md](docs/roadmap.md)
 
+## Objectifs du MVP(tutoriel)
+    1. Avoir un Level Desin
+    2. Avoir les assets pour la zone et les niveaux
+    3. Avoir les sprites et animations : Personnage jouable + Monstres 
+    4. Avoir Partie affichage du jeu : Ecran d'accueil.
+Ces objectifs peuvent être redéfinis.
+
 ## Journal de développement
 Voir [docs/journal.md](docs/journal.md)
 
